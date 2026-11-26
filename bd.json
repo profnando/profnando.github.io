@@ -828,5 +828,15 @@
     "tipo": "conteudo",
     "serie": "3",
     "atual": true
+  },
+  {
+    "titulo": "Metabolismo energético",
+    "descricao": "",
+    "link": "https://drive.google.com/file/d/1iAVBbau__0Ms35elE9Z9mrd7Rm5Aaabl/view?usp=sharing",
+    "img": "metabolismo.png",
+    "tags": "bioquimica",
+    "tipo": "conteudo",
+    "serie": "2",
+    "atual": true
   }
 ]
