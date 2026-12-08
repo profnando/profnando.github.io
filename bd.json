@@ -377,7 +377,7 @@
     "tags": "introducao a biologia",
     "tipo": "questoes",
     "serie": "1",
-    "atual": true
+    "atual": false
   },
   {
     "titulo": "Questões cadeias e teias alimentares",
@@ -845,7 +845,7 @@
     "link": "https://docs.google.com/document/d/19tELpfiqVHA05-sGUldsRCXw9TPo_SzWumOXl56xht4/edit?usp=sharing",
     "img": "caderno.jpg",
     "tags": "bioquimica",
-    "tipo": "atividade",
+    "tipo": "questoes",
     "serie": "1",
     "atual": true
   },
@@ -855,7 +855,7 @@
     "link": "https://docs.google.com/document/d/19FbeZSDaEz69eGL9w9SUt4K8dx5crvaX/edit?usp=sharing&ouid=113421151775825196689&rtpof=true&sd=true",
     "img": "caderno.jpg",
     "tags": "citologia",
-    "tipo": "atividade",
+    "tipo": "questoes",
     "serie": "1",
     "atual": true
   },
@@ -865,7 +865,7 @@
     "link": "https://docs.google.com/document/d/1YLfRYbWML5taYsxU46Y45dIu5SkOvyts/edit?usp=sharing&ouid=113421151775825196689&rtpof=true&sd=true",
     "img": "caderno.jpg",
     "tags": "citologia",
-    "tipo": "atividade",
+    "tipo": "questoes",
     "serie": "1",
     "atual": true
   },
@@ -875,7 +875,7 @@
     "link": "https://docs.google.com/document/d/1_hWtiWs_DqPyWptRh57uIdXse-E5TApq/edit?usp=sharing&ouid=113421151775825196689&rtpof=true&sd=true",
     "img": "caderno.jpg",
     "tags": "fisiologia",
-    "tipo": "atividade",
+    "tipo": "questoes",
     "serie": "2",
     "atual": true
   },
@@ -885,7 +885,7 @@
     "link": "https://docs.google.com/document/d/1S2uPFu9ddzm_XXCZEvlzsLqnN3tB0izN/edit?usp=sharing&ouid=113421151775825196689&rtpof=true&sd=true",
     "img": "caderno.jpg",
     "tags": "fisiologia",
-    "tipo": "atividade",
+    "tipo": "questoes",
     "serie": "2",
     "atual": true
   },
@@ -895,7 +895,7 @@
     "link": "https://docs.google.com/document/d/1Ka9KsVBMEy1z3_LIn7FDudrP6FDES35a/edit?usp=sharing&ouid=113421151775825196689&rtpof=true&sd=true",
     "img": "caderno.jpg",
     "tags": "genetica|evolucao",
-    "tipo": "atividade",
+    "tipo": "questoes",
     "serie": "3",
     "atual": true
   },
@@ -905,7 +905,7 @@
     "link": "https://docs.google.com/document/d/15A82USQ2oy6Jax6D-4FFi0koyV18ROZ62AEkQ9HbTgw/edit?usp=sharing",
     "img": "caderno.jpg",
     "tags": "evolucao",
-    "tipo": "atividade",
+    "tipo": "questoes",
     "serie": "3",
     "atual": true
   }
