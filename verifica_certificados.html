@@ -15,6 +15,7 @@
 
 </div>
 
+
 <script>
 
 function pegarIdURL(){
@@ -22,10 +23,18 @@ function pegarIdURL(){
     return params.get("id");
 }
 
+function normalizarNome(nome){
+    return nome
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .trim()
+        .replace(/\s+/g, " ")
+        .toUpperCase();
+}
+
 async function buscarCertificado(){
 
     const id = pegarIdURL();
-
     const response = await fetch("certificados.json");
     const dados = await response.json();
 
@@ -35,25 +44,69 @@ async function buscarCertificado(){
 
     if(certificado){
 
+        // Busca outros certificados do mesmo monitor
+        const outrosCertificados = dados.certificados.filter(c =>
+            normalizarNome(c.nome) === normalizarNome(certificado.nome) &&
+            c.id !== certificado.id &&
+            c.data !== certificado.data
+        );
+
+        // Constrói o histórico de monitoria
+        let historico = "";
+
+        if(outrosCertificados.length > 0){
+
+            historico = `
+                <hr>
+
+                <div class="alert alert-primary mb-0">
+                    <h6>Histórico de monitoria</h6>
+
+                    <p>
+                        Este monitor também exerceu atividades
+                        de monitoria nos seguintes períodos:
+                    </p>
+
+                    ${outrosCertificados.map(c => `
+                        <p class="mb-2">
+                            <strong>${c.data}</strong><br>
+
+                            <a href="verifica_certificados.html?id=${encodeURIComponent(c.id)}">
+                                Certificado: ${c.id}
+                            </a>
+                        </p>
+                    `).join("")}
+
+                </div>
+            `;
+        }
+
         resultado.innerHTML = `
-        <div class="card mx-auto shadow" style="max-width:400px;">
-            <div class="card-body text-center">
-                <h4 class="card-title mb-3">Certificado válido</h4>
-                <p><strong>Nome:</strong> ${certificado.nome}</p>
-                <p><strong>Data:</strong> ${certificado.data}</p>
-                <p><strong>Turma:</strong> ${certificado.turma}</p>
-                <p class="text-muted">ID: ${certificado.id}</p>
+            <div class="card mx-auto shadow" style="max-width:400px;">
+                <div class="card-body text-center">
+
+                    <h4 class="card-title mb-3">Certificado válido</h4>
+
+                    <p><strong>Nome:</strong> ${certificado.nome}</p>
+                    <p><strong>Data:</strong> ${certificado.data}</p>
+                    <p><strong>Turma:</strong> ${certificado.turma}</p>
+
+                    <p class="text-muted">ID: ${certificado.id}</p>
+
+                    ${historico}
+
+                </div>
             </div>
-        </div>
         `;
 
     } else {
 
         resultado.innerHTML = `
-        <div class="alert alert-danger text-center">
-            Certificado não encontrado.
-        </div>
+            <div class="alert alert-danger text-center">
+                Certificado não encontrado.
+            </div>
         `;
+
     }
 
 }
