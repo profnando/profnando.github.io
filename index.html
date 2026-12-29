@@ -1270,13 +1270,15 @@
 
                         <div class="col-md-4 text-center">
 
-                            <a href="verifica_certificados.html"
-                                class="btn-certificado">
+<button type="button"
+    class="btn btn-light"
+    data-bs-toggle="modal"
+    data-bs-target="#certificadoModal">
 
-                                Validar certificado
-                                <i class="bi bi-arrow-right ms-1"></i>
+    <i class="bi bi-patch-check"></i>
+    Consultar certificado
 
-                            </a>
+</button>
 
                         </div>
 
@@ -1290,6 +1292,115 @@
 
     </main>
 
+
+
+
+<!-- MODAL DE VERIFICAÇÃO DE CERTIFICADOS -->
+
+<div class="modal fade"
+    id="certificadoModal"
+    tabindex="-1"
+    aria-labelledby="certificadoTitulo"
+    aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content quiz-modal">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title" id="certificadoTitulo">
+
+                    <i class="bi bi-patch-check"></i>
+                    Verificação de certificados
+
+                </h5>
+
+                <button type="button"
+                    class="btn-close btn-close-white"
+                    data-bs-dismiss="modal"
+                    aria-label="Fechar">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <div class="text-center mb-4">
+
+                    <i class="bi bi-award"
+                        style="font-size: 60px; color: #39866c;">
+                    </i>
+
+                    <h3 class="mt-3">
+                        Certificados de monitoria
+                    </h3>
+
+                    <p class="text-muted">
+
+                        Informe o código de identificação
+                        presente no seu certificado para
+                        verificar sua autenticidade.
+
+                    </p>
+
+                </div>
+
+                <form id="form-certificado">
+
+                    <label for="codigo-certificado"
+                        class="form-label fw-semibold">
+
+                        Código do certificado
+
+                    </label>
+
+                    <input type="text"
+                        class="form-control form-control-lg"
+                        id="codigo-certificado"
+                        placeholder="Ex.: BIO100"
+                        autocomplete="off"
+                        style="text-transform: uppercase;"
+                        required>
+
+                    <div class="form-text">
+
+                        O código está disponível no
+                        certificado emitido.
+
+                    </div>
+
+                    <div id="aviso-certificado"
+                        class="text-danger mt-2"
+                        aria-live="polite">
+                    </div>
+
+                    <button type="submit"
+                        class="quiz-btn-principal mt-4">
+
+                        <i class="bi bi-search"></i>
+                        Verificar certificado
+
+                    </button>
+
+                </form>
+
+                <hr>
+
+                <p class="text-center text-muted small mb-0">
+
+                    Sistema de validação de certificados
+                    · Prof. Nando
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
 
 <!-- BOTÃO FLUTUANTE DO QUIZ -->
 
@@ -1518,6 +1629,65 @@
         listarConteudosAtuaisPorAno();
 
     });
+
+</script>
+
+
+<script>
+
+    document.getElementById("form-certificado")
+        .addEventListener("submit", function(evento) {
+
+            evento.preventDefault();
+
+            const codigo = document
+                .getElementById("codigo-certificado")
+                .value
+                .trim()
+                .toUpperCase();
+
+            const aviso = document.getElementById(
+                "aviso-certificado"
+            );
+
+            if (!/^BIO\d+$/.test(codigo)) {
+
+                aviso.textContent =
+                    "Informe um código válido. Exemplo: BIO100.";
+
+                return;
+
+            }
+
+            aviso.textContent = "";
+
+            window.location.href =
+                "verifica_certificados.html?id=" +
+                encodeURIComponent(codigo);
+
+        });
+
+
+    document.getElementById("certificadoModal")
+        .addEventListener("shown.bs.modal", function() {
+
+            document.getElementById(
+                "codigo-certificado"
+            ).focus();
+
+        });
+
+
+    document.getElementById("codigo-certificado")
+        .addEventListener("input", function() {
+
+            this.value = this.value.toUpperCase();
+
+            document.getElementById(
+                "aviso-certificado"
+            ).textContent = "";
+
+        });
 
 </script>
 
