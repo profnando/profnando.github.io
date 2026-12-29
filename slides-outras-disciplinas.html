@@ -1,132 +1,1028 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
-  <meta charset="UTF-8">
-  <title>Prof Nando | Slides de Biologia</title>
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" type="image/x-icon" href="img/icon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Bootstrap CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <!-- Bootstrap Icons -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <title>Outros temas | Prof. Nando</title>
 
-  <!-- CSS próprio -->
-  <link rel="stylesheet" href="style.css">
+    <!-- BOOTSTRAP -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+        rel="stylesheet">
+
+    <!-- FONTE -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+
+        /* =================================
+           CONFIGURAÇÕES GERAIS
+        ================================= */
+
+        :root {
+            --verde-escuro: #163d32;
+            --verde-principal: #39866c;
+            --verde-claro: #ddece3;
+            --verde-suave: #e6efe9;
+            --fundo: #f7f8f4;
+            --texto: #263238;
+            --texto-secundario: #65756c;
+        }
+
+        body {
+            background-color: var(--fundo);
+            color: var(--texto);
+            font-family: 'Inter', sans-serif;
+        }
+
+
+        /* =================================
+           NAVBAR
+        ================================= */
+
+        .navbar {
+            background-color: var(--verde-escuro);
+            padding: 18px 0;
+        }
+
+        .navbar-brand {
+            color: white;
+            font-weight: 800;
+            font-size: 1.4rem;
+        }
+
+        .navbar-brand:hover {
+            color: var(--verde-claro);
+        }
+
+        .navbar .nav-link {
+            color: #dcebe3;
+            font-size: 0.95rem;
+            font-weight: 500;
+            margin-left: 12px;
+        }
+
+        .navbar .nav-link:hover,
+        .navbar .nav-link.active {
+            color: white;
+        }
+
+
+        /* =================================
+           BANNER
+        ================================= */
+
+        .banner {
+            background: linear-gradient(
+                135deg,
+                #e6efe9,
+                #d5e7dc
+            );
+
+            padding: 55px 0;
+        }
+
+        .banner-etiqueta {
+            color: var(--verde-principal);
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .banner h1 {
+            color: var(--verde-escuro);
+            font-size: clamp(2.5rem, 5vw, 3.8rem);
+            font-weight: 800;
+            margin: 12px 0;
+        }
+
+        .banner p {
+            color: var(--texto-secundario);
+            max-width: 700px;
+            font-size: 1.05rem;
+            line-height: 1.8;
+            margin-bottom: 0;
+        }
+
+
+        /* =================================
+           BIBLIOTECA
+        ================================= */
+
+        .biblioteca {
+            padding: 45px 0 70px;
+            min-height: 60vh;
+        }
+
+        .titulo-secao {
+            color: var(--verde-escuro);
+            font-weight: 800;
+            font-size: 1.5rem;
+        }
+
+        .contador-geral {
+            color: var(--texto-secundario);
+            font-size: 0.9rem;
+        }
+
+
+        /* =================================
+           PESQUISA
+        ================================= */
+
+        .campo-pesquisa {
+            position: relative;
+            margin-bottom: 25px;
+        }
+
+        .campo-pesquisa i {
+            position: absolute;
+            top: 50%;
+            left: 18px;
+            transform: translateY(-50%);
+            color: var(--verde-principal);
+        }
+
+        .campo-pesquisa input {
+            width: 100%;
+            padding: 17px 20px 17px 48px;
+            border: 1px solid #dce5df;
+            border-radius: 12px;
+            background-color: white;
+            outline: none;
+        }
+
+        .campo-pesquisa input:focus {
+            border-color: var(--verde-principal);
+            box-shadow: 0 0 0 3px rgba(57, 134, 108, 0.1);
+        }
+
+
+        /* =================================
+           BOTÕES DE CONTROLE
+        ================================= */
+
+        .controles {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .btn-controle {
+            background-color: white;
+            border: 1px solid #dce5df;
+            border-radius: 8px;
+            padding: 9px 16px;
+            color: var(--verde-escuro);
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: 0.2s;
+        }
+
+        .btn-controle:hover {
+            background-color: var(--verde-claro);
+        }
+
+
+        /* =================================
+           CATEGORIAS EXPANSÍVEIS
+        ================================= */
+
+        .categoria {
+            background-color: white;
+            border: 1px solid #dce5df;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            overflow: hidden;
+        }
+
+        .categoria-botao {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            gap: 12px;
+            padding: 20px;
+            border: none;
+            background-color: white;
+            color: var(--verde-escuro);
+            font-size: 1rem;
+            font-weight: 700;
+            text-align: left;
+            transition: 0.25s;
+        }
+
+        .categoria-botao:hover {
+            background-color: var(--verde-suave);
+        }
+
+        .categoria-botao[aria-expanded="true"] {
+            background-color: var(--verde-escuro);
+            color: white;
+        }
+
+        .categoria-botao .seta {
+            margin-left: auto;
+            transition: transform 0.25s;
+        }
+
+        .categoria-botao[aria-expanded="true"] .seta {
+            transform: rotate(180deg);
+        }
+
+        .contador {
+            background-color: var(--verde-suave);
+            color: var(--verde-escuro);
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 5px 10px;
+            border-radius: 20px;
+            white-space: nowrap;
+        }
+
+        .categoria-conteudo {
+            background-color: #edf2ed;
+            padding: 20px;
+        }
+
+
+        /* =================================
+           CARDS ORIGINAIS
+        ================================= */
+
+        #categorias .cartao {
+            width: 25%;
+            margin-top: 16px !important;
+            margin-bottom: 0 !important;
+        }
+
+        #categorias .card {
+            width: 100% !important;
+            background-color: white;
+            border: 1px solid #dce5df;
+            border-radius: 14px;
+            overflow: hidden;
+
+            transition:
+                transform 0.25s,
+                box-shadow 0.25s;
+        }
+
+        #categorias .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(22, 61, 50, 0.10);
+        }
+
+
+        /* =================================
+           THUMBNAILS
+        ================================= */
+
+        #categorias .card-img-top {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: contain;
+            background-color: var(--verde-suave);
+        }
+
+        #categorias .card-body {
+            padding: 16px;
+        }
+
+        #categorias .card-title {
+            color: var(--verde-escuro);
+            font-size: 1rem;
+            font-weight: 700;
+            line-height: 1.4;
+        }
+
+        #categorias .card-text {
+            color: var(--texto-secundario);
+            font-size: 0.85rem;
+            line-height: 1.6;
+        }
+
+        #categorias .btn-primary {
+            background-color: var(--verde-escuro);
+            border-color: var(--verde-escuro);
+            border-radius: 8px;
+            padding: 10px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        #categorias .btn-primary:hover {
+            background-color: var(--verde-principal);
+            border-color: var(--verde-principal);
+        }
+
+
+        /* =================================
+           MENSAGENS
+        ================================= */
+
+        .mensagem {
+            text-align: center;
+            color: var(--texto-secundario);
+            padding: 40px 15px;
+        }
+
+
+        /* =================================
+           RODAPÉ
+        ================================= */
+
+        footer {
+            background-color: var(--verde-escuro);
+            color: #dcebe3;
+            padding: 40px 0;
+        }
+
+        footer h5 {
+            color: white;
+            font-weight: 700;
+        }
+
+        footer p {
+            font-size: 0.85rem;
+            line-height: 1.8;
+            margin-bottom: 0;
+        }
+
+
+        /* =================================
+           RESPONSIVIDADE
+        ================================= */
+
+        @media (max-width: 991px) {
+
+            #categorias .cartao {
+                width: 33.333333%;
+            }
+
+        }
+
+        @media (max-width: 767px) {
+
+            .banner {
+                padding: 35px 0;
+            }
+
+            .biblioteca {
+                padding: 30px 0;
+            }
+
+            #categorias .cartao {
+                width: 50%;
+            }
+
+            #categorias .card-body {
+                padding: 12px;
+            }
+
+            #categorias .card-title {
+                font-size: 0.9rem;
+            }
+
+            .categoria-botao {
+                padding: 15px;
+                font-size: 0.9rem;
+            }
+
+            .categoria-conteudo {
+                padding: 12px;
+            }
+
+        }
+
+    </style>
+
 </head>
 
 <body>
 
-  <!-- NAVBAR -->
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-    <div class="container">
-      <a class="navbar-brand" href="index.html">Slides atuais</a>
 
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-        <span class="navbar-toggler-icon"></span>
-      </button>
+    <!-- =================================
+         NAVBAR PRINCIPAL
+    ================================= -->
 
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item">
-            <a class="nav-link active" href="slides-biologia.html">Biologia</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="slides-outras-disciplinas.html">Outros temas</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
+    <nav class="navbar navbar-expand-lg navbar-dark">
 
-  <!-- CONTEÚDO -->
-  <div class="container my-5">
+        <div class="container">
 
-    <h2 class="mb-4">Conteúdos de Biologia</h2>
-
-    <div class="accordion" id="accordionOutras">
-
-      <!-- Geografia -->
-      <div class="card mb-3">
-        <div class="card-header bg-dark text-light">
-          <button class="btn btn-dark w-100 text-start" data-bs-toggle="collapse" data-bs-target="#geo">
-            🌍 Geografia
-          </button>
-        </div>
-        <div id="geo" class="collapse" data-bs-parent="#accordionOutras">
-          <div class="card-body">
-            <div class="row" id="lista-geografia"></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Física -->
-      <div class="card mb-3">
-        <div class="card-header bg-dark text-light">
-          <button class="btn btn-dark w-100 text-start" data-bs-toggle="collapse" data-bs-target="#fis">
-            ⚛️ Física
-          </button>
-        </div>
-        <div id="fis" class="collapse" data-bs-parent="#accordionOutras">
-          <div class="card-body">
-            <div class="row" id="lista-fisica"></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Informática -->
-      <div class="card mb-3">
-        <div class="card-header bg-dark text-light">
-          <button class="btn btn-dark w-100 text-start" data-bs-toggle="collapse" data-bs-target="#info">
-            💻 Informática
-          </button>
-        </div>
-        <div id="info" class="collapse" data-bs-parent="#accordionOutras">
-          <div class="card-body">
-            <div class="row" id="lista-informatica"></div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-
-    <!-- FOOTER -->
-    <footer class="bg-dark text-light mt-5">
-      <div class="container py-4">
-        <div class="row align-items-center">
-
-          <div class="col-md-8">
-            <p class="mb-0 small">
-              <strong>Fernando Soares</strong><br>
-              Licenciado em Ciências Biológicas – UFC<br>
-              Analista e Desenvolvedor de Sistemas – UNIFOR<br>
-              Técnico em Redes – Escola Profissionalizante
-            </p>
-          </div>
-
-          <div class="col-md-4 text-md-end mt-3 mt-md-0">
-            <a href="https://instagram.com/SEU_INSTAGRAM" target="_blank" class="text-light fs-4 text-decoration-none">
-              <i class="bi bi-instagram"></i>
+            <a class="navbar-brand" href="index.html">
+                Prof. Nando
             </a>
-          </div>
+
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal"
+                aria-expanded="false"
+                aria-label="Abrir menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse"
+                id="menuPrincipal">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Início
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="biologia.html">
+                            Biologia
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active"
+                            href="#"
+                            aria-current="page">
+                            Outros temas
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                            href="index.html#materiais">
+                            Materiais
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                            href="index.html#monitoria">
+                            Certificados
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
 
         </div>
-      </div>
+
+    </nav>
+
+
+    <!-- =================================
+         BANNER
+    ================================= -->
+
+    <header class="banner">
+
+        <div class="container">
+
+            <span class="banner-etiqueta">
+                Além da Biologia
+            </span>
+
+            <h1>Outros temas</h1>
+
+            <p>
+                Explore materiais didáticos de diferentes áreas
+                do conhecimento e amplie sua aprendizagem
+                para além das ciências biológicas.
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- =================================
+         BIBLIOTECA
+    ================================= -->
+
+    <main class="biblioteca">
+
+        <div class="container">
+
+
+            <!-- PESQUISA -->
+
+            <div class="campo-pesquisa">
+
+                <i class="bi bi-search"></i>
+
+                <input
+                    type="search"
+                    id="pesquisa"
+                    aria-label="Pesquisar conteúdos"
+                    placeholder="Pesquisar conteúdo, assunto ou disciplina..."
+                    disabled>
+
+            </div>
+
+
+            <!-- TÍTULO -->
+
+            <h2 class="titulo-secao">
+                Áreas do conhecimento
+            </h2>
+
+            <p class="contador-geral"
+                id="contador-geral"
+                aria-live="polite">
+
+                Carregando materiais...
+
+            </p>
+
+
+            <!-- BOTÕES DE CONTROLE -->
+
+            <div class="controles">
+
+                <button class="btn-controle"
+                    type="button"
+                    id="btn-expandir">
+
+                    <i class="bi bi-arrows-expand"></i>
+                    Expandir todas
+
+                </button>
+
+                <button class="btn-controle"
+                    type="button"
+                    id="btn-recolher">
+
+                    <i class="bi bi-arrows-collapse"></i>
+                    Recolher todas
+
+                </button>
+
+            </div>
+
+
+            <!-- CATEGORIAS GERADAS AUTOMATICAMENTE -->
+
+            <div id="categorias"></div>
+
+        </div>
+
+    </main>
+
+
+    <!-- =================================
+         RODAPÉ
+    ================================= -->
+
+    <footer>
+
+        <div class="container">
+
+            <h5>Fernando Soares Martins Alves</h5>
+
+            <p>Licenciado em Ciências Biológicas – UFC</p>
+
+            <p>Analista e Desenvolvedor de Sistemas – UNIFOR</p>
+
+            <p>Técnico em Redes – EEEP</p>
+
+            <hr>
+
+            <p>
+                © <span id="ano"></span> Prof. Nando
+                | Ciência, tecnologia e educação.
+            </p>
+
+        </div>
+
     </footer>
 
-    <!-- Bootstrap JS -->
+
+    <!-- =================================
+         JAVASCRIPTS
+    ================================= -->
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-    <!-- JS do projeto -->
-    <script src="bd.js" defer></script>
-    <script src="logica.js" defer></script>
+    <script src="logica.js"></script>
+
     <script>
-      document.addEventListener("DOMContentLoaded", () => {
-        listarOutrasDisciplinas();
-      });
+
+        (() => {
+
+            /* =================================
+               DISCIPLINAS
+            ================================= */
+
+            const areasOutrosTemas = [
+
+                { nome: "Geografia", tag: "geografia" },
+
+                { nome: "Física", tag: "fisica" },
+
+                { nome: "Informática", tag: "informatica" }
+
+            ];
+
+
+            let bancoOutrosTemas = [];
+
+
+            /* =================================
+               NORMALIZAÇÃO DE TEXTOS
+            ================================= */
+
+            function normalizar(texto) {
+
+                return String(texto ?? "")
+                    .normalize("NFD")
+                    .replace(/[\u0300-\u036f]/g, "")
+                    .toLowerCase()
+                    .trim();
+
+            }
+
+
+            /* =================================
+               IDENTIFICAÇÃO DAS TAGS
+            ================================= */
+
+            function obterTags(slide) {
+
+                const tags = Array.isArray(slide.tags)
+                    ? slide.tags.join("|")
+                    : slide.tags;
+
+                return normalizar(tags)
+                    .split("|")
+                    .map(tag => tag.trim());
+
+            }
+
+
+            /* =================================
+               CARREGAR BANCO DE DADOS
+            ================================= */
+
+            async function carregarBiblioteca() {
+
+                try {
+
+                    const resposta = await fetch("bd.json");
+
+                    if (!resposta.ok) {
+
+                        throw new Error(
+                            "Falha ao carregar o JSON"
+                        );
+
+                    }
+
+                    const dados = await resposta.json();
+
+                    if (!Array.isArray(dados)) {
+
+                        throw new Error(
+                            "Formato de JSON inválido"
+                        );
+
+                    }
+
+                    bancoOutrosTemas = dados;
+
+                    if (typeof criarCard !== "function") {
+
+                        throw new Error(
+                            "Função criarCard não encontrada"
+                        );
+
+                    }
+
+                    renderizarBiblioteca();
+
+                    document.getElementById("pesquisa")
+                        .disabled = false;
+
+                } catch (erro) {
+
+                    document.getElementById("contador-geral")
+                        .textContent = "Materiais indisponíveis.";
+
+                    document.getElementById("categorias")
+                        .innerHTML = `
+
+                            <div class="mensagem">
+
+                                Não foi possível carregar os materiais.
+                                Tente novamente mais tarde.
+
+                            </div>
+
+                        `;
+
+                    console.error(erro);
+
+                }
+
+            }
+
+
+            /* =================================
+               RENDERIZAR BIBLIOTECA
+            ================================= */
+
+            function renderizarBiblioteca(pesquisa = "") {
+
+                const container =
+                    document.getElementById("categorias");
+
+                container.innerHTML = "";
+
+                const termo = normalizar(pesquisa);
+
+                const materiaisEncontrados = new Set();
+
+
+                areasOutrosTemas.forEach((area, indice) => {
+
+                    /* FILTRAR MATERIAIS */
+
+                    const slides = bancoOutrosTemas.filter(slide => {
+
+                        const pertenceArea =
+                            obterTags(slide).includes(area.tag);
+
+                        const ehConteudo =
+                            normalizar(slide.tipo) === "conteudo";
+
+                        const textoPesquisa = normalizar(
+
+                            (slide.titulo || "") + " " +
+                            (slide.descricao || "") + " " +
+                            (slide.tags || "") + " " +
+                            area.nome
+
+                        );
+
+                        const correspondePesquisa =
+                            textoPesquisa.includes(termo);
+
+                        return pertenceArea &&
+                               ehConteudo &&
+                               correspondePesquisa;
+
+                    });
+
+
+                    /* OCULTAR CATEGORIAS VAZIAS */
+
+                    if (slides.length === 0) return;
+
+
+                    /* CONTABILIZAR MATERIAIS */
+
+                    slides.forEach(slide => {
+
+                        materiaisEncontrados.add(slide);
+
+                    });
+
+
+                    const idCollapse = "categoria-" + indice;
+
+                    const idLista = "lista-categoria-" + indice;
+
+                    const aberto = termo !== "";
+
+
+                    /* CRIAR CATEGORIA */
+
+                    const categoria =
+                        document.createElement("section");
+
+                    categoria.className = "categoria";
+
+                    categoria.innerHTML = `
+
+                        <h3 class="m-0">
+
+                            <button
+                                class="categoria-botao ${aberto ? "" : "collapsed"}"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#${idCollapse}"
+                                aria-expanded="${aberto}"
+                                aria-controls="${idCollapse}">
+
+                                <span>${area.nome}</span>
+
+                                <span class="contador">
+                                    ${slides.length}
+                                </span>
+
+                                <i class="bi bi-chevron-down seta"></i>
+
+                            </button>
+
+                        </h3>
+
+                        <div
+                            class="collapse ${aberto ? "show" : ""}"
+                            id="${idCollapse}">
+
+                            <div class="categoria-conteudo">
+
+                                <div class="row g-3" id="${idLista}">
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    `;
+
+
+                    container.appendChild(categoria);
+
+
+                    /* =================================
+                       GERAR CARDS ORIGINAIS
+                    ================================= */
+
+                    slides.forEach(slide => {
+
+                        criarCard(
+
+                            slide.img,
+
+                            slide.titulo,
+
+                            slide.descricao || "",
+
+                            slide.link,
+
+                            idLista
+
+                        );
+
+                    });
+
+                });
+
+
+                /* =================================
+                   CONTADOR GERAL
+                ================================= */
+
+                const total = materiaisEncontrados.size;
+
+                document.getElementById("contador-geral")
+                    .textContent = total === 1
+
+                        ? "1 material disponível"
+
+                        : total + " materiais disponíveis";
+
+
+                /* NENHUM RESULTADO */
+
+                if (total === 0) {
+
+                    container.innerHTML = `
+
+                        <div class="mensagem">
+
+                            Nenhum conteúdo encontrado.
+
+                        </div>
+
+                    `;
+
+                }
+
+
+                /* =================================
+                   PERSONALIZAR BOTÕES
+                ================================= */
+
+                container.querySelectorAll(".btn-primary")
+                    .forEach(botao => {
+
+                        botao.textContent = "Acessar slides";
+
+                        botao.setAttribute(
+                            "rel",
+                            "noopener noreferrer"
+                        );
+
+                    });
+
+
+                /* =================================
+                   OTIMIZAR THUMBNAILS
+                ================================= */
+
+                container.querySelectorAll(".card-img-top")
+                    .forEach(imagem => {
+
+                        imagem.loading = "lazy";
+
+                        imagem.alt = "";
+
+                    });
+
+            }
+
+
+            /* =================================
+               EXPANDIR TODAS
+            ================================= */
+
+            function expandirTodas() {
+
+                document.querySelectorAll("#categorias .collapse")
+                    .forEach(elemento => {
+
+                        bootstrap.Collapse.getOrCreateInstance(
+
+                            elemento,
+
+                            { toggle: false }
+
+                        ).show();
+
+                    });
+
+            }
+
+
+            /* =================================
+               RECOLHER TODAS
+            ================================= */
+
+            function recolherTodas() {
+
+                document.querySelectorAll("#categorias .collapse")
+                    .forEach(elemento => {
+
+                        bootstrap.Collapse.getOrCreateInstance(
+
+                            elemento,
+
+                            { toggle: false }
+
+                        ).hide();
+
+                    });
+
+            }
+
+
+            /* =================================
+               INICIALIZAÇÃO
+            ================================= */
+
+            document.addEventListener("DOMContentLoaded", () => {
+
+                document.getElementById("ano")
+                    .textContent = new Date().getFullYear();
+
+
+                document.getElementById("btn-expandir")
+                    .addEventListener("click", expandirTodas);
+
+
+                document.getElementById("btn-recolher")
+                    .addEventListener("click", recolherTodas);
+
+
+                document.getElementById("pesquisa")
+                    .addEventListener("input", function () {
+
+                        renderizarBiblioteca(this.value);
+
+                    });
+
+
+                carregarBiblioteca();
+
+            });
+
+        })();
+
     </script>
 
 </body>

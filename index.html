@@ -1,122 +1,1527 @@
+
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 
 <head>
-  <meta charset="UTF-8">
-  <link rel="icon" type="image/x-icon" href="img/icon.png">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-    crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="style.css">
-  <title>Prof Nando</title>
-</head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>Prof. Nando | Biologia e Educação</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="quiz.css">
+
+
+    <style>
+
+        :root {
+            --verde-escuro: #163d32;
+            --verde-principal: #39866c;
+            --verde-claro: #d dece3;
+            --verde-suave: #e6efe9;
+            --fundo: #f7f8f4;
+            --texto: #263238;
+            --texto-secundario: #65756c;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--fundo);
+            color: var(--texto);
+            margin: 0;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* MENU DE NAVEGAÇÃO */
+
+        .navbar {
+            background-color: var(--verde-escuro);
+            padding: 18px 0;
+        }
+
+        .navbar-brand {
+            color: white !important;
+            font-size: 1.4rem;
+            font-weight: 800;
+        }
+
+        .navbar-brand i {
+            margin-right: 8px;
+            color: #a9d9b8;
+        }
+
+        .nav-link {
+            color: #dcebe3 !important;
+            font-size: 0.95rem;
+            font-weight: 500;
+            margin-left: 15px;
+            transition: 0.2s;
+        }
+
+        .nav-link:hover {
+            color: white !important;
+        }
+
+        /* BANNER PRINCIPAL */
+
+        .hero {
+            background: linear-gradient(
+                120deg,
+                #e6efe9,
+                #d5e7dc
+            );
+            padding: 85px 0;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .hero-label {
+            color: var(--verde-principal);
+            font-weight: 700;
+            font-size: 0.85rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 800;
+            line-height: 1.12;
+            letter-spacing: -2px;
+            color: var(--verde-escuro);
+            margin-bottom: 25px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #52665b;
+            max-width: 550px;
+        }
+
+        .btn-verde {
+            background-color: var(--verde-escuro);
+            color: white;
+            padding: 14px 26px;
+            border-radius: 10px;
+            font-weight: 600;
+            border: none;
+            transition: 0.25s;
+            display: inline-block;
+        }
+
+        .btn-verde:hover {
+            background-color: var(--verde-principal);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .hero-arte {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 330px;
+        }
+
+        .hero-arte svg {
+            width: 100%;
+            max-width: 390px;
+        }
+
+        /* SEÇÕES */
+
+        .secao {
+            padding: 65px 0;
+        }
+
+        .titulo-secao {
+            font-size: 1.9rem;
+            font-weight: 800;
+            color: var(--verde-escuro);
+            letter-spacing: -0.8px;
+            margin-bottom: 12px;
+        }
+
+        .subtitulo-secao {
+            color: var(--texto-secundario);
+            line-height: 1.7;
+            margin-bottom: 32px;
+        }
+
+        /* CARDS DE NAVEGAÇÃO */
+
+        .card-acesso {
+            background: white;
+            border: 1px solid #e0e7e1;
+            border-radius: 18px;
+            padding: 28px;
+            height: 100%;
+            min-height: 240px;
+            display: flex;
+            flex-direction: column;
+            color: var(--texto);
+            transition: all 0.25s ease;
+        }
+
+        .card-acesso:hover {
+            transform: translateY(-6px);
+            border-color: #92bda6;
+            box-shadow: 0 12px 28px rgba(22, 61, 50, 0.08);
+            color: var(--texto);
+        }
+
+        .icone-card {
+            width: 60px;
+            height: 60px;
+            background-color: var(--verde-suave);
+            color: var(--verde-principal);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.7rem;
+            margin-bottom: 22px;
+        }
+
+        .card-acesso h3 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--verde-escuro);
+            margin-bottom: 12px;
+        }
+
+        .card-acesso p {
+            font-size: 0.92rem;
+            line-height: 1.7;
+            color: var(--texto-secundario);
+        }
+
+        .card-link {
+            margin-top: auto;
+            padding-top: 12px;
+            color: var(--verde-principal);
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        /* ÁREAS DA BIOLOGIA */
+
+        .secao-biologia {
+            background-color: #edf2ed;
+        }
+
+        .area-card {
+            background: white;
+            border: 1px solid #e0e7e1;
+            border-radius: 14px;
+            padding: 22px;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            transition: 0.25s;
+            color: var(--verde-escuro);
+        }
+
+        .area-card:hover {
+            background-color: #dcebe1;
+            color: var(--verde-escuro);
+            transform: translateY(-3px);
+        }
+
+        .area-card i {
+            font-size: 1.8rem;
+            color: var(--verde-principal);
+        }
+
+        .area-card h3 {
+            font-size: 1rem;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .area-card small {
+            color: var(--texto-secundario);
+            font-size: 0.8rem;
+        }
+
+        /* MONITORIA E CERTIFICADOS */
+
+        .monitoria {
+            background: linear-gradient(
+                120deg,
+                #163d32,
+                #285e4c
+            );
+            color: white;
+            border-radius: 22px;
+            padding: 45px;
+        }
+
+        .monitoria h2 {
+            font-weight: 700;
+            font-size: 1.8rem;
+        }
+
+        .monitoria p {
+            color: #d6e7de;
+            line-height: 1.7;
+            margin-bottom: 0;
+        }
+
+        .monitoria-icone {
+            font-size: 4rem;
+            color: #a9d9b8;
+        }
+
+        .btn-certificado {
+            background-color: white;
+            color: var(--verde-escuro);
+            border-radius: 10px;
+            padding: 14px 24px;
+            font-weight: 600;
+            display: inline-block;
+            transition: 0.25s;
+        }
+
+        .btn-certificado:hover {
+            background-color: #dcebe1;
+            color: var(--verde-escuro);
+        }
+
+        /* RODAPÉ */
+
+        footer {
+            background-color: var(--verde-escuro);
+            color: white;
+            padding: 45px 0 25px;
+        }
+
+        footer h4 {
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+
+        footer p {
+            color: #c5d9ce;
+            font-size: 0.85rem;
+            line-height: 1.8;
+            margin-bottom: 4px;
+        }
+
+        footer hr {
+            border-color: #9db7a9;
+            margin: 25px 0;
+        }
+
+        .copyright {
+            color: #a9c4b5;
+            font-size: 0.8rem;
+        }
+
+        /* RESPONSIVIDADE */
+
+        @media (max-width: 768px) {
+
+            .hero {
+                padding: 50px 0 25px;
+            }
+
+            .hero h1 {
+                letter-spacing: -1px;
+            }
+
+            .hero-arte {
+                min-height: 220px;
+                margin-top: 25px;
+            }
+
+            .hero-arte svg {
+                max-width: 250px;
+            }
+
+            .secao {
+                padding: 40px 0;
+            }
+
+            .monitoria {
+                padding: 28px;
+                text-align: center;
+            }
+
+            .monitoria-icone {
+                margin-bottom: 20px;
+            }
+
+            .nav-link {
+                margin-left: 0;
+            }
+
+            .card-acesso {
+                min-height: 210px;
+                padding: 22px;
+            }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                scroll-behavior: auto !important;
+                transition: none !important;
+            }
+        }
+
+
+/* =================================
+   MENU DE SÉRIES
+================================= */
+
+.serie-link {
+    border: none;
+    cursor: pointer;
+}
+
+.serie-link i {
+    font-size: 0.85rem;
+    transition: transform 0.25s ease;
+}
+
+/* Botão da série selecionada */
+
+.serie-link[aria-expanded="true"] {
+    background-color: #163d32;
+    color: white;
+}
+
+.serie-link[aria-expanded="true"] i {
+    transform: rotate(180deg);
+}
+
+
+/* =================================
+   PAINEL EXPANSÍVEL DE SLIDES
+================================= */
+
+.painel-slides {
+    background-color: #edf2ed;
+    padding: 35px 0;
+    border-bottom: 1px solid #d5e7dc;
+}
+
+.titulo-slides {
+    color: #163d32;
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.descricao-slides {
+    color: #65756c;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+
+/* =================================
+   CARDS GERADOS PELO JAVASCRIPT
+================================= */
+
+#accordion-series .cartao {
+    width: 25%;
+    margin-top: 16px !important;
+    margin-bottom: 0 !important;
+}
+
+#accordion-series .card {
+    width: 100% !important;
+    background-color: white;
+    border: 1px solid #dce5df;
+    border-radius: 14px;
+    overflow: hidden;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+#accordion-series .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(22, 61, 50, 0.10);
+}
+
+
+/* THUMBNAILS ORIGINAIS */
+
+#accordion-series .card-img-top {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background-color: #e6efe9;
+}
+
+
+/* CONTEÚDO DOS CARDS */
+
+#accordion-series .card-body {
+    padding: 16px;
+}
+
+#accordion-series .card-title {
+    color: #163d32;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+#accordion-series .card-text {
+    color: #65756c;
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+
+/* BOTÃO DE ACESSO */
+
+#accordion-series .btn-primary {
+    background-color: #163d32;
+    border: 1px solid #163d32;
+    color: white;
+
+    border-radius: 8px;
+    padding: 10px;
+
+    font-size: 0.85rem;
+    font-weight: 600;
+
+    transition: 0.25s ease;
+}
+
+#accordion-series .btn-primary:hover {
+    background-color: #39866c;
+    border-color: #39866c;
+}
+
+
+/* =================================
+   RESPONSIVIDADE
+================================= */
+
+/* Tablets */
+
+@media (max-width: 991px) {
+
+    #accordion-series .cartao {
+        width: 33.333333%;
+    }
+
+}
+
+/* Celulares */
+
+@media (max-width: 767px) {
+
+    #accordion-series .cartao {
+        width: 50%;
+    }
+
+    .painel-slides {
+        padding: 25px 0;
+    }
+
+    .titulo-slides {
+        font-size: 1.25rem;
+    }
+
+    #accordion-series .card-body {
+        padding: 12px;
+    }
+
+    #accordion-series .card-title {
+        font-size: 0.9rem;
+    }
+
+    #accordion-series .card-text {
+        font-size: 0.8rem;
+    }
+
+}
+
+    </style>
+
+</head>
 
 <body>
 
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-    <a class="navbar-brand" href="index.html">Slides atuais</a>
+    <!-- MENU DE NAVEGAÇÃO -->
 
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+    <nav class="navbar navbar-expand-lg navbar-dark">
 
-    <div class="collapse navbar-collapse" id="navbarNav">
-      <ul class="navbar-nav">
-        <li class="nav-item">
-          <a class="nav-link" href="slides-biologia.html">Biologia</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="slides-outras-disciplinas.html">Outros temas</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" onclick="buscarCertificado()">Verificar certificado</a>
-        </li>
-      </ul>
-    </div>
-  </nav>
+        <div class="container">
 
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-leaf"></i>
+                Prof. Nando
+            </a>
 
-  <div class="container cont">
-    <div class="row">
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu"
+                aria-controls="menu"
+                aria-expanded="false"
+                aria-label="Abrir menu">
 
+                <span class="navbar-toggler-icon"></span>
 
-    </div>
-  </div>
+            </button>
 
-  <div class="accordion" id="accordionSeries">
+            <div class="collapse navbar-collapse" id="menu">
 
-    <!-- 1º ano -->
-    <div class="card mb-3">
-      <div class="card-header bg-dark text-light">
-        <button class="btn btn-dark w-100 text-start" data-bs-toggle="collapse" data-bs-target="#ano1">
-          📘 1º Ano
-        </button>
-      </div>
-      <div id="ano1" class="collapse">
-        <div class="card-body">
-          <div class="row" id="lista-1-ano"></div>
-        </div>
-      </div>
-    </div>
+                <ul class="navbar-nav ms-auto">
 
-    <!-- 2º ano -->
-    <div class="card mb-3">
-      <div class="card-header bg-dark text-light">
-        <button class="btn btn-dark w-100 text-start" data-bs-toggle="collapse" data-bs-target="#ano2">
-          📗 2º Ano
-        </button>
-      </div>
-      <div id="ano2" class="collapse">
-        <div class="card-body">
-          <div class="row" id="lista-2-ano"></div>
-        </div>
-      </div>
-    </div>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Início</a>
+                    </li>
 
-    <!-- 3º ano -->
-    <div class="card mb-3">
-      <div class="card-header bg-dark text-light">
-        <button class="btn btn-dark w-100 text-start" data-bs-toggle="collapse" data-bs-target="#ano3">
-          📕 3º Ano
-        </button>
-      </div>
-      <div id="ano3" class="collapse">
-        <div class="card-body">
-          <div class="row" id="lista-3-ano"></div>
-        </div>
-      </div>
-    </div>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#materiais">
+                            Materiais
+                        </a>
+                    </li>
 
-  </div>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#biologia">
+                            Biologia
+                        </a>
+                    </li>
 
-  <footer class="bg-dark text-light mt-5">
-    <div class="container py-4">
-      <div class="row align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#monitoria">
+                            Certificados
+                        </a>
+                    </li>
 
-        <!-- Nome e formação -->
-        <div class="col-md-8">
-          <p class="mb-0 small">
-            <strong>Fernando Soares</strong><br>
-            Licenciado em Ciências Biológicas – UFC<br>
-            Analista e Desenvolvedor de Sistemas – UNIFOR<br>
-            Técnico em Redes – Escola Profissionalizante
-          </p>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre">
+                            Sobre
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
         </div>
 
-      </div>
-    </div>
-  </footer>
+    </nav>
 
-  <script src="logica.js"></script>
-  <script>
-    document.addEventListener("DOMContentLoaded", listarConteudosAtuaisPorAno);
-  </script>
+
+<!-- MENU DE SLIDES POR SÉRIE -->
+
+
+<!-- MENU DE SLIDES POR SÉRIE -->
+
+<section id="slides-por-serie">
+
+    <nav class="navbar-series" aria-label="Slides por série">
+
+        <div class="container">
+
+            <div class="series-titulo">
+                Slides atuais por série
+            </div>
+
+            <div class="series-menu">
+
+                <button class="serie-link collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapse-1-ano"
+                    aria-expanded="false"
+                    aria-controls="collapse-1-ano">
+
+                    1º ano
+                    <i class="bi bi-chevron-down"></i>
+
+                </button>
+
+                <button class="serie-link collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapse-2-ano"
+                    aria-expanded="false"
+                    aria-controls="collapse-2-ano">
+
+                    2º ano
+                    <i class="bi bi-chevron-down"></i>
+
+                </button>
+
+                <button class="serie-link collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapse-3-ano"
+                    aria-expanded="false"
+                    aria-controls="collapse-3-ano">
+
+                    3º ano
+                    <i class="bi bi-chevron-down"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+<style>
+
+/* MENU DE SLIDES POR SÉRIE */
+
+.navbar-series {
+    background-color: #39866c;
+    padding: 16px 0;
+}
+
+.series-titulo {
+    color: white;
+    text-align: center;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.series-menu {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.serie-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    background-color: white;
+    color: #163d32;
+
+    padding: 12px 30px;
+    border-radius: 8px;
+
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+
+    flex: 1;
+    max-width: 250px;
+
+    transition: all 0.25s ease;
+}
+
+.serie-link i {
+    font-size: 1.3rem;
+}
+
+.serie-link:hover {
+    background-color: #d5e7dc;
+    color: #163d32;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+/* RESPONSIVIDADE DO MENU DE SÉRIES */
+
+@media (max-width: 768px) {
+
+    .series-menu {
+        gap: 8px;
+    }
+
+    .serie-link {
+        padding: 12px 5px;
+        font-size: 0.9rem;
+        gap: 5px;
+    }
+
+    .serie-link i {
+        font-size: 1rem;
+    }
+
+    .series-titulo {
+        font-size: 0.7rem;
+    }
+
+}
+
+</style>
+    </nav>
+
+
+    <!-- CONTEÚDOS DAS SÉRIES -->
+
+    <div id="accordion-series">
+
+        <!-- PRIMEIRO ANO -->
+
+        <div class="collapse"
+            id="collapse-1-ano"
+            data-bs-parent="#accordion-series">
+
+            <div class="painel-slides">
+
+                <div class="container">
+
+                    <h2 class="titulo-slides">
+                        Slides atuais — 1º ano
+                    </h2>
+
+                    <p class="descricao-slides">
+                        Materiais utilizados nas aulas do primeiro ano.
+                    </p>
+
+                    <div class="row g-3" id="lista-1-ano"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- SEGUNDO ANO -->
+
+        <div class="collapse"
+            id="collapse-2-ano"
+            data-bs-parent="#accordion-series">
+
+            <div class="painel-slides">
+
+                <div class="container">
+
+                    <h2 class="titulo-slides">
+                        Slides atuais — 2º ano
+                    </h2>
+
+                    <p class="descricao-slides">
+                        Materiais utilizados nas aulas do segundo ano.
+                    </p>
+
+                    <div class="row g-3" id="lista-2-ano"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- TERCEIRO ANO -->
+
+        <div class="collapse"
+            id="collapse-3-ano"
+            data-bs-parent="#accordion-series">
+
+            <div class="painel-slides">
+
+                <div class="container">
+
+                    <h2 class="titulo-slides">
+                        Slides atuais — 3º ano
+                    </h2>
+
+                    <p class="descricao-slides">
+                        Materiais utilizados nas aulas do terceiro ano.
+                    </p>
+
+                    <div class="row g-3" id="lista-3-ano"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- BANNER PRINCIPAL -->
+
+    <header class="hero">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-7">
+
+                    <div class="hero-label">
+                        Biologia & Educação
+                    </div>
+
+                    <h1>
+                        Explorando a<br>
+                        ciência da vida.
+                    </h1>
+
+                    <p>
+                        Um espaço dedicado ao conhecimento,
+                        à curiosidade científica e à aprendizagem.
+                        Encontre materiais didáticos, atividades
+                        e recursos para estudar Biologia dentro
+                        e fora da sala de aula.
+                    </p>
+
+                    <a href="#materiais" class="btn-verde mt-3">
+                        Explorar conteúdos
+                        <i class="bi bi-arrow-right ms-2"></i>
+                    </a>
+
+                </div>
+
+                <div class="col-lg-5 hero-arte">
+
+                    <!-- ILUSTRAÇÃO DE DNA EM SVG -->
+
+                    <svg viewBox="0 0 400 400"
+                        xmlns="http://www.w3.org/2000/svg"
+                        aria-hidden="true">
+
+                        <circle cx="200" cy="200" r="165"
+                            fill="#c7dfd0" opacity=".65"/>
+
+                        <circle cx="200" cy="200" r="140"
+                            fill="none" stroke="#a9cdb8"
+                            stroke-width="1" stroke-dasharray="5 9"/>
+
+                        <g transform="rotate(28 200 200)">
+
+                            <g stroke="#7eb49a"
+                                stroke-width="7"
+                                stroke-linecap="round">
+
+                                <path d="M154 65 L246 65"/>
+                                <path d="M129 95 L271 95"/>
+                                <path d="M141 125 L259 125"/>
+                                <path d="M176 155 L224 155"/>
+                                <path d="M176 215 L224 215"/>
+                                <path d="M141 245 L259 245"/>
+                                <path d="M129 275 L271 275"/>
+                                <path d="M154 305 L246 305"/>
+
+                            </g>
+
+                            <path
+                                d="M200 35
+                                C105 75 105 115 200 185
+                                C295 255 295 295 200 345"
+                                fill="none"
+                                stroke="#163d32"
+                                stroke-width="12"
+                                stroke-linecap="round"/>
+
+                            <path
+                                d="M200 35
+                                C295 75 295 115 200 185
+                                C105 255 105 295 200 345"
+                                fill="none"
+                                stroke="#39866c"
+                                stroke-width="12"
+                                stroke-linecap="round"/>
+
+                        </g>
+
+                        <g fill="#39866c" opacity=".6">
+
+                            <circle cx="65" cy="100" r="7"/>
+                            <circle cx="330" cy="80" r="5"/>
+                            <circle cx="340" cy="280" r="9"/>
+                            <circle cx="85" cy="310" r="5"/>
+                            <circle cx="305" cy="345" r="4"/>
+
+                        </g>
+
+                        <g stroke="#39866c"
+                            stroke-width="2"
+                            fill="none"
+                            opacity=".6">
+
+                            <path d="M40 200 L60 185 L80 200 L80 223 L60 238 L40 223 Z"/>
+
+                            <path d="M305 145 L325 130 L345 145 L345 168 L325 183 L305 168 Z"/>
+
+                        </g>
+
+                    </svg>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- MATERIAIS DIDÁTICOS -->
+
+    <main>
+
+        <section class="secao" id="materiais">
+
+            <div class="container">
+
+                <h2 class="titulo-secao">
+                    O que você procura?
+                </h2>
+
+                <p class="subtitulo-secao">
+                    Acesse os materiais e recursos disponíveis
+                    para complementar seus estudos.
+                </p>
+
+                <div class="row g-4">
+
+                    <!-- SLIDES ATUAIS -->
+
+                    <div class="col-6 col-lg-3">
+
+                        <a href="slides_atuais.html"
+                            class="card-acesso">
+
+                            <div class="icone-card">
+                                <i class="bi bi-easel2"></i>
+                            </div>
+
+                            <h3>Slides atuais</h3>
+
+                            <p>
+                                Acompanhe os conteúdos
+                                trabalhados nas aulas.
+                            </p>
+
+                            <div class="card-link">
+                                Acessar
+                                <i class="bi bi-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- BIOLOGIA -->
+
+                    <div class="col-6 col-lg-3">
+
+                        <a href="biologia.html"
+                            class="card-acesso">
+
+                            <div class="icone-card">
+                                <i class="bi bi-diagram-3"></i>
+                            </div>
+
+                            <h3>Biologia</h3>
+
+                            <p>
+                                Explore os conteúdos
+                                organizados por área
+                                do conhecimento.
+                            </p>
+
+                            <div class="card-link">
+                                Acessar
+                                <i class="bi bi-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- ATIVIDADES -->
+
+                    <div class="col-6 col-lg-3">
+
+                        <a href="tds_biologia.html"
+                            class="card-acesso">
+
+                            <div class="icone-card">
+                                <i class="bi bi-journal-text"></i>
+                            </div>
+
+                            <h3>TDs de Biologia</h3>
+
+                            <p>
+                                Pratique, revise e
+                                aprofunde seus
+                                conhecimentos.
+                            </p>
+
+                            <div class="card-link">
+                                Acessar
+                                <i class="bi bi-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- OUTROS TEMAS -->
+
+                    <div class="col-6 col-lg-3">
+
+                        <a href="outros_temas.html"
+                            class="card-acesso">
+
+                            <div class="icone-card">
+                                <i class="bi bi-collection"></i>
+                            </div>
+
+                            <h3>Outros temas</h3>
+
+                            <p>
+                                Materiais complementares
+                                e outros assuntos
+                                relacionados à ciência.
+                            </p>
+
+                            <div class="card-link">
+                                Acessar
+                                <i class="bi bi-arrow-right"></i>
+                            </div>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ÁREAS DA BIOLOGIA -->
+
+        <section class="secao secao-biologia" id="biologia">
+
+            <div class="container">
+
+                <h2 class="titulo-secao">
+                    Explore a Biologia
+                </h2>
+
+                <p class="subtitulo-secao">
+                    Conheça as diferentes áreas que nos ajudam
+                    a compreender os seres vivos.
+                </p>
+
+                <div class="row g-3">
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <a href="biologia.html" class="area-card">
+
+                            <i class="bi bi-droplet"></i>
+
+                            <div>
+                                <h3>Bioquímica</h3>
+                                <small>As moléculas da vida</small>
+                            </div>
+
+                        </a>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <a href="biologia.html" class="area-card">
+
+                            <i class="bi bi-bounding-box-circles"></i>
+
+                            <div>
+                                <h3>Citologia</h3>
+                                <small>A organização celular</small>
+                            </div>
+
+                        </a>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <a href="biologia.html" class="area-card">
+
+                            <i class="bi bi-diagram-3"></i>
+
+                            <div>
+                                <h3>Genética</h3>
+                                <small>Hereditariedade e DNA</small>
+                            </div>
+
+                        </a>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <a href="biologia.html" class="area-card">
+
+                            <i class="bi bi-flower1"></i>
+
+                            <div>
+                                <h3>Botânica</h3>
+                                <small>O universo das plantas</small>
+                            </div>
+
+                        </a>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <a href="biologia.html" class="area-card">
+
+                            <i class="bi bi-bug"></i>
+
+                            <div>
+                                <h3>Zoologia</h3>
+                                <small>A diversidade animal</small>
+                            </div>
+
+                        </a>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <a href="biologia.html" class="area-card">
+
+                            <i class="bi bi-globe-americas"></i>
+
+                            <div>
+                                <h3>Ecologia</h3>
+                                <small>Vida e meio ambiente</small>
+                            </div>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MONITORIA E CERTIFICADOS -->
+
+        <section class="secao" id="monitoria">
+
+            <div class="container">
+
+                <div class="monitoria">
+
+                    <div class="row align-items-center g-4">
+
+                        <div class="col-md-2 text-center">
+
+                            <i class="bi bi-patch-check monitoria-icone"></i>
+
+                        </div>
+
+                        <div class="col-md-6">
+
+                            <h2>Certificados de monitoria</h2>
+
+                            <p>
+                                Consulte a autenticidade dos
+                                certificados emitidos e confira
+                                os períodos de atuação dos
+                                monitores de Biologia.
+                            </p>
+
+                        </div>
+
+                        <div class="col-md-4 text-center">
+
+                            <a href="verifica_certificados.html"
+                                class="btn-certificado">
+
+                                Validar certificado
+                                <i class="bi bi-arrow-right ms-1"></i>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+<!-- BOTÃO FLUTUANTE DO QUIZ -->
+
+<button id="quiz-flutuante"
+    type="button"
+    data-bs-toggle="modal"
+    data-bs-target="#quizModal"
+    aria-label="Abrir desafio de Biologia"
+    title="Desafio de Biologia">
+
+    <i class="bi bi-lightbulb"></i>
+    <span>Quiz</span>
+
+</button>
+
+
+<!-- MODAL PRINCIPAL DO QUIZ -->
+
+<div class="modal fade" id="quizModal"
+    tabindex="-1"
+    aria-labelledby="quizTitulo"
+    aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+
+        <div class="modal-content quiz-modal">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title" id="quizTitulo">
+                    <i class="bi bi-lightbulb"></i>
+                    Desafio de Biologia
+                </h5>
+
+                <button type="button"
+                    class="btn-close btn-close-white"
+                    data-bs-dismiss="modal"
+                    aria-label="Fechar">
+                </button>
+
+            </div>
+
+            <div class="modal-body" id="quiz-conteudo">
+
+                <!-- Conteúdo gerado pelo JavaScript -->
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- MODAL DE RESULTADO -->
+
+<div class="modal fade" id="quizResultadoModal"
+    tabindex="-1"
+    aria-labelledby="quizResultadoTitulo"
+    aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+
+        <div class="modal-content quiz-modal">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title" id="quizResultadoTitulo">
+                    Resultado do desafio
+                </h5>
+
+                <button type="button"
+                    class="btn-close btn-close-white"
+                    data-bs-dismiss="modal"
+                    aria-label="Fechar">
+                </button>
+
+            </div>
+
+            <div class="modal-body text-center">
+
+                <i class="bi bi-trophy quiz-trofeu"></i>
+
+                <h3>Desafio concluído!</h3>
+
+                <p>Você fez</p>
+
+                <div class="quiz-circulo" id="quiz-circulo">
+
+                    <div class="quiz-circulo-interno">
+
+                        <strong id="quiz-pontuacao">0/10</strong>
+
+                        <span>PONTOS</span>
+
+                    </div>
+
+                </div>
+
+                <h5 id="quiz-mensagem"></h5>
+
+                <div class="quiz-estatisticas">
+
+                    <div class="quiz-acertos">
+
+                        <strong id="quiz-total-acertos">0</strong>
+
+                        <span>Acertos</span>
+
+                    </div>
+
+                    <div class="quiz-erros">
+
+                        <strong id="quiz-total-erros">0</strong>
+
+                        <span>Erros</span>
+
+                    </div>
+
+                </div>
+
+                <button class="quiz-btn-principal"
+                    id="quiz-reiniciar">
+
+                    <i class="bi bi-arrow-repeat"></i>
+                    Jogar novamente
+
+                </button>
+
+                <button class="quiz-btn-secundario"
+                    data-bs-dismiss="modal">
+
+                    Voltar ao site
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+    <!-- RODAPÉ -->
+
+    <footer id="sobre">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-md-7">
+
+                    <h4>
+                        <i class="bi bi-leaf me-2"></i>
+                        Prof. Nando
+                    </h4>
+
+                    <p>Fernando Soares Martins Alves</p>
+
+                    <p>
+                        Licenciado em Ciências Biológicas – UFC
+                    </p>
+
+                    <p>
+                        Analista e Desenvolvedor de Sistemas – UNIFOR
+                    </p>
+
+                    <p>
+                        Técnico em Redes – EEEP
+                    </p>
+
+                </div>
+
+                <div class="col-md-5">
+
+                    <h4>Ciência e educação</h4>
+
+                    <p>
+                        Um espaço de compartilhamento
+                        do conhecimento e incentivo
+                        à curiosidade científica.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="copyright text-center">
+
+                &copy; <span id="ano"></span> Prof. Nando.
+                Todos os direitos reservados.
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+
+        document.getElementById("ano").textContent =
+            new Date().getFullYear();
+
+    </script>
+
+
+<!-- JAVASCRIPT ORIGINAL DO SITE -->
+
+<script src="logica.js"></script>
+<script src="quiz.js"></script>
+<script>
+
+    document.addEventListener("DOMContentLoaded", function () {
+
+        listarConteudosAtuaisPorAno();
+
+    });
+
+</script>
 
 
 </body>
+
+</html>

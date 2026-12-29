@@ -1,0 +1,725 @@
+
+[
+    {
+        "id": 1,
+        "tema": "Citologia",
+        "serie": "1",
+        "dificuldade": "facil",
+        "pergunta": "Qual estrutura celular realiza a síntese de proteínas?",
+        "alternativas": [
+            "Lisossomo",
+            "Mitocôndria",
+            "Ribossomo",
+            "Centríolo",
+            "Peroxissomo"
+        ],
+        "correta": 2,
+        "explicacao": "Os ribossomos realizam a tradução do RNA mensageiro, produzindo proteínas."
+    },
+    {
+        "id": 2,
+        "tema": "Bioquímica",
+        "serie": "1",
+        "dificuldade": "facil",
+        "pergunta": "Qual carboidrato constitui a principal reserva energética dos animais?",
+        "alternativas": [
+            "Celulose",
+            "Glicogênio",
+            "Amido",
+            "Quitina",
+            "Sacarose"
+        ],
+        "correta": 1,
+        "explicacao": "O glicogênio é um polissacarídeo de reserva energética, armazenado principalmente no fígado e nos músculos dos vertebrados."
+    },
+    {
+        "id": 3,
+        "tema": "Metabolismo energético",
+        "serie": "1",
+        "dificuldade": "media",
+        "pergunta": "Em qual região celular ocorre a glicólise?",
+        "alternativas": [
+            "Núcleo",
+            "Matriz mitocondrial",
+            "Complexo golgiense",
+            "Citosol",
+            "Retículo endoplasmático"
+        ],
+        "correta": 3,
+        "explicacao": "A glicólise ocorre no citosol e promove a degradação da glicose em moléculas de piruvato."
+    },
+    {
+        "id": 4,
+        "tema": "Citologia",
+        "serie": "1",
+        "dificuldade": "facil",
+        "pergunta": "Qual organela realiza a fotossíntese nas células vegetais?",
+        "alternativas": [
+            "Cloroplasto",
+            "Vacúolo",
+            "Mitocôndria",
+            "Lisossomo",
+            "Ribossomo"
+        ],
+        "correta": 0,
+        "explicacao": "Os cloroplastos contêm pigmentos fotossintetizantes e estruturas responsáveis pelas etapas da fotossíntese."
+    },
+    {
+        "id": 5,
+        "tema": "Bioquímica",
+        "serie": "1",
+        "dificuldade": "media",
+        "pergunta": "Qual é a principal função das enzimas?",
+        "alternativas": [
+            "Armazenar informações genéticas",
+            "Transportar oxigênio",
+            "Aumentar a energia de ativação",
+            "Armazenar energia luminosa",
+            "Catalisar reações químicas"
+        ],
+        "correta": 4,
+        "explicacao": "As enzimas aceleram reações químicas ao reduzir a energia de ativação necessária."
+    },
+    {
+        "id": 6,
+        "tema": "Divisão celular",
+        "serie": "1",
+        "dificuldade": "media",
+        "pergunta": "Em qual fase da mitose os cromossomos se alinham na região equatorial da célula?",
+        "alternativas": [
+            "Prófase",
+            "Metáfase",
+            "Anáfase",
+            "Telófase",
+            "Interfase"
+        ],
+        "correta": 1,
+        "explicacao": "Durante a metáfase, os cromossomos duplicados alinham-se na placa metafásica."
+    },
+    {
+        "id": 7,
+        "tema": "Citologia",
+        "serie": "1",
+        "dificuldade": "media",
+        "pergunta": "Qual processo corresponde ao transporte de água através de uma membrana seletivamente permeável?",
+        "alternativas": [
+            "Fagocitose",
+            "Transporte ativo",
+            "Osmose",
+            "Exocitose",
+            "Pinocitose"
+        ],
+        "correta": 2,
+        "explicacao": "A osmose é o movimento passivo de água através de uma membrana seletivamente permeável, determinado pela diferença de potencial hídrico."
+    },
+    {
+        "id": 8,
+        "tema": "Bioquímica",
+        "serie": "1",
+        "dificuldade": "facil",
+        "pergunta": "Quais moléculas constituem as unidades básicas das proteínas?",
+        "alternativas": [
+            "Monossacarídeos",
+            "Nucleotídeos",
+            "Ácidos graxos",
+            "Aminoácidos",
+            "Glicerol"
+        ],
+        "correta": 3,
+        "explicacao": "As proteínas são constituídas por cadeias de aminoácidos unidos por ligações peptídicas."
+    },
+    {
+        "id": 9,
+        "tema": "Metabolismo energético",
+        "serie": "1",
+        "dificuldade": "media",
+        "pergunta": "Quais são os principais produtos da fermentação alcoólica realizada por leveduras?",
+        "alternativas": [
+            "Etanol e dióxido de carbono",
+            "Ácido lático e oxigênio",
+            "Glicose e água",
+            "Metano e oxigênio",
+            "Ácido acético e glicogênio"
+        ],
+        "correta": 0,
+        "explicacao": "Na fermentação alcoólica, o piruvato é convertido em etanol, com liberação de dióxido de carbono."
+    },
+    {
+        "id": 10,
+        "tema": "Embriologia",
+        "serie": "1",
+        "dificuldade": "media",
+        "pergunta": "Durante qual etapa do desenvolvimento embrionário ocorre a formação dos folhetos germinativos?",
+        "alternativas": [
+            "Fecundação",
+            "Clivagem",
+            "Compactação",
+            "Blastulação",
+            "Gastrulação"
+        ],
+        "correta": 4,
+        "explicacao": "A gastrulação estabelece os folhetos germinativos que darão origem aos diferentes tecidos e órgãos."
+    },
+    {
+        "id": 11,
+        "tema": "Microbiologia",
+        "serie": "2",
+        "dificuldade": "facil",
+        "pergunta": "Qual característica distingue as bactérias das células eucarióticas?",
+        "alternativas": [
+            "Ausência de material genético",
+            "Ausência de núcleo delimitado por membrana",
+            "Ausência de membrana plasmática",
+            "Ausência de ribossomos",
+            "Ausência de metabolismo"
+        ],
+        "correta": 1,
+        "explicacao": "As bactérias são procariontes e não possuem núcleo delimitado por envoltório nuclear."
+    },
+    {
+        "id": 12,
+        "tema": "Botânica",
+        "serie": "2",
+        "dificuldade": "facil",
+        "pergunta": "Qual tecido vegetal transporta principalmente água e sais minerais das raízes para as folhas?",
+        "alternativas": [
+            "Floema",
+            "Epiderme",
+            "Xilema",
+            "Colênquima",
+            "Meristema"
+        ],
+        "correta": 2,
+        "explicacao": "O xilema é responsável pelo transporte da seiva bruta, constituída principalmente por água e sais minerais."
+    },
+    {
+        "id": 13,
+        "tema": "Zoologia",
+        "serie": "2",
+        "dificuldade": "media",
+        "pergunta": "A presença de exoesqueleto quitinoso e apêndices articulados caracteriza qual filo animal?",
+        "alternativas": [
+            "Annelida",
+            "Mollusca",
+            "Cnidaria",
+            "Arthropoda",
+            "Echinodermata"
+        ],
+        "correta": 3,
+        "explicacao": "Os artrópodes apresentam exoesqueleto constituído principalmente por quitina e apêndices articulados."
+    },
+    {
+        "id": 14,
+        "tema": "Parasitologia",
+        "serie": "2",
+        "dificuldade": "facil",
+        "pergunta": "Qual organismo é o agente etiológico da doença de Chagas?",
+        "alternativas": [
+            "Trypanosoma cruzi",
+            "Plasmodium vivax",
+            "Giardia duodenalis",
+            "Entamoeba histolytica",
+            "Leishmania infantum"
+        ],
+        "correta": 0,
+        "explicacao": "A doença de Chagas é causada pelo protozoário Trypanosoma cruzi."
+    },
+    {
+        "id": 15,
+        "tema": "Botânica",
+        "serie": "2",
+        "dificuldade": "media",
+        "pergunta": "Qual grupo vegetal apresenta flores e frutos?",
+        "alternativas": [
+            "Briófitas",
+            "Licófitas",
+            "Samambaias",
+            "Gimnospermas",
+            "Angiospermas"
+        ],
+        "correta": 4,
+        "explicacao": "As angiospermas apresentam flores e produzem frutos, estruturas que geralmente se desenvolvem a partir do ovário floral."
+    },
+    {
+        "id": 16,
+        "tema": "Fisiologia humana",
+        "serie": "2",
+        "dificuldade": "facil",
+        "pergunta": "Qual hormônio promove a redução da concentração de glicose no sangue?",
+        "alternativas": [
+            "Glucagon",
+            "Insulina",
+            "Adrenalina",
+            "Cortisol",
+            "Ocitocina"
+        ],
+        "correta": 1,
+        "explicacao": "A insulina favorece a captação e o armazenamento de glicose, contribuindo para a redução da glicemia."
+    },
+    {
+        "id": 17,
+        "tema": "Zoologia",
+        "serie": "2",
+        "dificuldade": "media",
+        "pergunta": "Qual grupo de animais apresenta cnidócitos?",
+        "alternativas": [
+            "Poríferos",
+            "Moluscos",
+            "Cnidários",
+            "Anelídeos",
+            "Equinodermos"
+        ],
+        "correta": 2,
+        "explicacao": "Os cnidócitos são células especializadas dos cnidários, utilizadas principalmente na defesa e na captura de presas."
+    },
+    {
+        "id": 18,
+        "tema": "Fisiologia humana",
+        "serie": "2",
+        "dificuldade": "facil",
+        "pergunta": "Em qual estrutura pulmonar ocorre a maior parte das trocas gasosas?",
+        "alternativas": [
+            "Traqueia",
+            "Laringe",
+            "Brônquios",
+            "Alvéolos",
+            "Faringe"
+        ],
+        "correta": 3,
+        "explicacao": "Os alvéolos possuem paredes delgadas e estão associados a capilares sanguíneos, permitindo a difusão dos gases respiratórios."
+    },
+    {
+        "id": 19,
+        "tema": "Microbiologia",
+        "serie": "2",
+        "dificuldade": "media",
+        "pergunta": "Qual substância constitui um componente característico da parede celular dos fungos?",
+        "alternativas": [
+            "Quitina",
+            "Celulose",
+            "Peptidoglicano",
+            "Glicogênio",
+            "Amido"
+        ],
+        "correta": 0,
+        "explicacao": "A quitina é um componente estrutural característico da parede celular dos fungos."
+    },
+    {
+        "id": 20,
+        "tema": "Botânica",
+        "serie": "2",
+        "dificuldade": "media",
+        "pergunta": "Qual hormônio vegetal está diretamente associado ao amadurecimento de muitos frutos?",
+        "alternativas": [
+            "Auxina",
+            "Citocinina",
+            "Giberelina",
+            "Ácido abscísico",
+            "Etileno"
+        ],
+        "correta": 4,
+        "explicacao": "O etileno é um hormônio vegetal gasoso que participa do amadurecimento, especialmente em frutos climatéricos."
+    },
+    {
+        "id": 21,
+        "tema": "Genética",
+        "serie": "3",
+        "dificuldade": "media",
+        "pergunta": "No cruzamento Aa × Aa, qual é a probabilidade de um descendente apresentar o genótipo aa?",
+        "alternativas": [
+            "0%",
+            "25%",
+            "50%",
+            "75%",
+            "100%"
+        ],
+        "correta": 1,
+        "explicacao": "O cruzamento produz a proporção genotípica esperada de 1 AA : 2 Aa : 1 aa. Portanto, a probabilidade de aa é 25%."
+    },
+    {
+        "id": 22,
+        "tema": "Evolução",
+        "serie": "3",
+        "dificuldade": "media",
+        "pergunta": "Qual processo favorece a reprodução diferencial de indivíduos com características hereditárias vantajosas em determinado ambiente?",
+        "alternativas": [
+            "Deriva genética",
+            "Fluxo gênico",
+            "Seleção natural",
+            "Mutação neutra",
+            "Recombinação genética"
+        ],
+        "correta": 2,
+        "explicacao": "A seleção natural favorece características hereditárias que aumentam o sucesso reprodutivo em determinado contexto ambiental."
+    },
+    {
+        "id": 23,
+        "tema": "Ecologia",
+        "serie": "3",
+        "dificuldade": "facil",
+        "pergunta": "Qual nível trófico é ocupado pelos organismos autotróficos em uma cadeia alimentar?",
+        "alternativas": [
+            "Consumidores primários",
+            "Consumidores secundários",
+            "Consumidores terciários",
+            "Produtores",
+            "Decompositores"
+        ],
+        "correta": 3,
+        "explicacao": "Os produtores sintetizam matéria orgânica a partir de substâncias inorgânicas e constituem a base das cadeias alimentares."
+    },
+    {
+        "id": 24,
+        "tema": "Genética",
+        "serie": "3",
+        "dificuldade": "facil",
+        "pergunta": "Qual base nitrogenada está presente no RNA em substituição à timina?",
+        "alternativas": [
+            "Uracila",
+            "Adenina",
+            "Guanina",
+            "Citosina",
+            "Hipoxantina"
+        ],
+        "correta": 0,
+        "explicacao": "O RNA apresenta uracila como uma de suas quatro bases nitrogenadas canônicas, enquanto o DNA apresenta timina."
+    },
+    {
+        "id": 25,
+        "tema": "Ecologia",
+        "serie": "3",
+        "dificuldade": "media",
+        "pergunta": "Qual relação ecológica ocorre quando duas espécies se beneficiam da interação?",
+        "alternativas": [
+            "Competição",
+            "Parasitismo",
+            "Predação",
+            "Amensalismo",
+            "Mutualismo"
+        ],
+        "correta": 4,
+        "explicacao": "O mutualismo é uma interação interespecífica na qual ambas as espécies obtêm benefícios."
+    },
+    {
+        "id": 26,
+        "tema": "Evolução",
+        "serie": "3",
+        "dificuldade": "media",
+        "pergunta": "Estruturas com origem evolutiva comum, mesmo quando desempenham funções diferentes, são denominadas:",
+        "alternativas": [
+            "Análogas",
+            "Homólogas",
+            "Vestigiais",
+            "Convergentes",
+            "Miméticas"
+        ],
+        "correta": 1,
+        "explicacao": "Estruturas homólogas compartilham uma origem evolutiva comum, podendo apresentar funções distintas."
+    },
+    {
+        "id": 27,
+        "tema": "Genética",
+        "serie": "3",
+        "dificuldade": "media",
+        "pergunta": "Qual genótipo representa um indivíduo heterozigoto para determinado gene com dois alelos, A e a?",
+        "alternativas": [
+            "AA",
+            "aa",
+            "Aa",
+            "AAA",
+            "aaa"
+        ],
+        "correta": 2,
+        "explicacao": "Um indivíduo heterozigoto possui dois alelos diferentes para determinado locus gênico."
+    },
+    {
+        "id": 28,
+        "tema": "Ecologia",
+        "serie": "3",
+        "dificuldade": "media",
+        "pergunta": "Qual processo corresponde ao enriquecimento excessivo de ambientes aquáticos por nutrientes, como nitrogênio e fósforo?",
+        "alternativas": [
+            "Magnificação trófica",
+            "Desertificação",
+            "Bioacumulação",
+            "Eutrofização",
+            "Sucessão primária"
+        ],
+        "correta": 3,
+        "explicacao": "A eutrofização pode provocar proliferação excessiva de algas e cianobactérias e redução do oxigênio dissolvido na água."
+    },
+    {
+        "id": 29,
+        "tema": "Biotecnologia",
+        "serie": "3",
+        "dificuldade": "media",
+        "pergunta": "Qual técnica permite amplificar regiões específicas do DNA?",
+        "alternativas": [
+            "PCR",
+            "Eletroforese",
+            "Centrifugação",
+            "Cromatografia",
+            "Microscopia eletrônica"
+        ],
+        "correta": 0,
+        "explicacao": "A reação em cadeia da polimerase, ou PCR, permite produzir numerosas cópias de uma região específica do DNA."
+    },
+    {
+        "id": 30,
+        "tema": "Evolução",
+        "serie": "3",
+        "dificuldade": "media",
+        "pergunta": "Qual mecanismo evolutivo altera aleatoriamente as frequências alélicas, especialmente em populações pequenas?",
+        "alternativas": [
+            "Seleção direcional",
+            "Seleção sexual",
+            "Fluxo gênico",
+            "Seleção estabilizadora",
+            "Deriva genética"
+        ],
+        "correta": 4,
+        "explicacao": "A deriva genética consiste em alterações aleatórias das frequências alélicas, com efeitos mais intensos em populações pequenas."
+    }
+,
+{
+    "id": 31,
+    "tema": "Metodologia científica",
+    "serie": "1",
+    "dificuldade": "facil",
+    "pergunta": "Como se denomina uma explicação provisória que pode ser testada cientificamente?",
+    "alternativas": ["Hipótese", "Lei", "Conclusão", "Observação"],
+    "correta": 0,
+    "explicacao": "Uma hipótese é uma explicação provisória que pode ser testada por observações ou experimentos."
+},
+{
+    "id": 32,
+    "tema": "Metodologia científica",
+    "serie": "1",
+    "dificuldade": "media",
+    "pergunta": "Qual variável é manipulada intencionalmente pelo pesquisador?",
+    "alternativas": ["Dependente", "Independente", "Controlada", "Resposta"],
+    "correta": 1,
+    "explicacao": "A variável independente é manipulada para investigar seus efeitos sobre a variável dependente."
+},
+{
+    "id": 33,
+    "tema": "Origem da vida",
+    "serie": "1",
+    "dificuldade": "facil",
+    "pergunta": "Qual teoria afirma que seres vivos surgem de outros seres vivos preexistentes?",
+    "alternativas": ["Abiogênese", "Panspermia", "Biogênese", "Fixismo"],
+    "correta": 2,
+    "explicacao": "A biogênese estabelece que os seres vivos se originam de outros seres vivos."
+},
+{
+    "id": 34,
+    "tema": "Origem da vida",
+    "serie": "1",
+    "dificuldade": "media",
+    "pergunta": "Quais compostos orgânicos foram obtidos no experimento clássico de Miller e Urey?",
+    "alternativas": ["Proteínas", "DNA", "Celulose", "Aminoácidos"],
+    "correta": 3,
+    "explicacao": "O experimento demonstrou a possibilidade de formação abiótica de aminoácidos em determinadas condições."
+},
+{
+    "id": 35,
+    "tema": "Bioquímica",
+    "serie": "1",
+    "dificuldade": "facil",
+    "pergunta": "Qual elemento químico integra a estrutura da hemoglobina e participa do transporte de oxigênio?",
+    "alternativas": ["Ferro", "Cálcio", "Sódio", "Iodo"],
+    "correta": 0,
+    "explicacao": "O ferro presente no grupo heme permite a ligação reversível do oxigênio à hemoglobina."
+},
+{
+    "id": 36,
+    "tema": "Bioquímica",
+    "serie": "1",
+    "dificuldade": "facil",
+    "pergunta": "A deficiência de qual vitamina pode causar escorbuto?",
+    "alternativas": ["Vitamina A", "Vitamina C", "Vitamina D", "Vitamina K"],
+    "correta": 1,
+    "explicacao": "A vitamina C participa da síntese de colágeno. Sua deficiência pode causar escorbuto."
+},
+{
+    "id": 37,
+    "tema": "Bioquímica",
+    "serie": "1",
+    "dificuldade": "media",
+    "pergunta": "Qual lipídio constitui a base estrutural das membranas celulares?",
+    "alternativas": ["Triglicerídeo", "Carotenoide", "Fosfolipídio", "Cera"],
+    "correta": 2,
+    "explicacao": "Os fosfolipídios organizam-se em uma bicamada que constitui a estrutura básica das membranas celulares."
+},
+{
+    "id": 38,
+    "tema": "Bioquímica",
+    "serie": "1",
+    "dificuldade": "facil",
+    "pergunta": "Qual açúcar está presente nos nucleotídeos do DNA?",
+    "alternativas": ["Glicose", "Frutose", "Ribose", "Desoxirribose"],
+    "correta": 3,
+    "explicacao": "A desoxirribose é a pentose presente no DNA, enquanto a ribose está presente no RNA."
+},
+{
+    "id": 39,
+    "tema": "Bioquímica",
+    "serie": "1",
+    "dificuldade": "media",
+    "pergunta": "Como se denomina a alteração da conformação de uma proteína pelo calor?",
+    "alternativas": ["Desnaturação", "Replicação", "Transcrição", "Tradução"],
+    "correta": 0,
+    "explicacao": "A desnaturação altera a conformação espacial da proteína e pode comprometer sua função."
+},
+{
+    "id": 40,
+    "tema": "Citologia",
+    "serie": "1",
+    "dificuldade": "facil",
+    "pergunta": "Qual organela participa da modificação e do empacotamento de proteínas?",
+    "alternativas": ["Lisossomo", "Complexo golgiense", "Centríolo", "Peroxissomo"],
+    "correta": 1,
+    "explicacao": "O complexo golgiense modifica, classifica e direciona proteínas e outras moléculas."
+},
+{
+    "id": 41,
+    "tema": "Citologia",
+    "serie": "1",
+    "dificuldade": "facil",
+    "pergunta": "Qual organela está diretamente associada à digestão intracelular?",
+    "alternativas": ["Ribossomo", "Cloroplasto", "Lisossomo", "Centríolo"],
+    "correta": 2,
+    "explicacao": "Os lisossomos contêm enzimas hidrolíticas responsáveis pela degradação de materiais intracelulares."
+},
+{
+    "id": 42,
+    "tema": "Citologia",
+    "serie": "1",
+    "dificuldade": "media",
+    "pergunta": "Qual processo permite que uma célula englobe partículas sólidas?",
+    "alternativas": ["Osmose", "Exocitose", "Difusão", "Fagocitose"],
+    "correta": 3,
+    "explicacao": "A fagocitose é uma modalidade de endocitose que permite a incorporação de partículas sólidas."
+},
+{
+    "id": 43,
+    "tema": "Citologia",
+    "serie": "1",
+    "dificuldade": "media",
+    "pergunta": "Qual estrutura nuclear participa da formação das subunidades ribossômicas?",
+    "alternativas": ["Nucléolo", "Cromatina", "Carioteca", "Nucleoplasma"],
+    "correta": 0,
+    "explicacao": "O nucléolo participa da produção de RNA ribossômico e da montagem das subunidades dos ribossomos."
+},
+{
+    "id": 44,
+    "tema": "Citologia",
+    "serie": "1",
+    "dificuldade": "media",
+    "pergunta": "Qual processo transporta substâncias contra seu gradiente de concentração com gasto energético?",
+    "alternativas": ["Difusão simples", "Transporte ativo", "Osmose", "Difusão facilitada"],
+    "correta": 1,
+    "explicacao": "O transporte ativo utiliza energia para transportar substâncias contra seu gradiente eletroquímico."
+},
+{
+    "id": 45,
+    "tema": "Metabolismo energético",
+    "serie": "1",
+    "dificuldade": "media",
+    "pergunta": "Qual molécula funciona como a principal moeda energética celular?",
+    "alternativas": ["DNA", "RNA", "ATP", "GTP"],
+    "correta": 2,
+    "explicacao": "O ATP fornece energia para diversos processos celulares por meio de sua hidrólise."
+},
+{
+    "id": 46,
+    "tema": "Metabolismo energético",
+    "serie": "1",
+    "dificuldade": "media",
+    "pergunta": "Qual substância atua como aceptor final de elétrons na respiração aeróbica?",
+    "alternativas": ["Glicose", "Piruvato", "Etanol", "Oxigênio"],
+    "correta": 3,
+    "explicacao": "O oxigênio recebe elétrons ao final da cadeia respiratória e participa da formação de água."
+},
+{
+    "id": 47,
+    "tema": "Metabolismo energético",
+    "serie": "1",
+    "dificuldade": "media",
+    "pergunta": "Qual molécula fornece o oxigênio liberado durante a fotossíntese oxigênica?",
+    "alternativas": ["Água", "Glicose", "ATP", "Gás carbônico"],
+    "correta": 0,
+    "explicacao": "O oxigênio liberado na fotossíntese resulta da quebra de moléculas de água no fotossistema II."
+},
+{
+    "id": 48,
+    "tema": "Metabolismo energético",
+    "serie": "1",
+    "dificuldade": "dificil",
+    "pergunta": "Em qual região do cloroplasto ocorre o ciclo de Calvin?",
+    "alternativas": ["Tilacoide", "Estroma", "Grana", "Membrana externa"],
+    "correta": 1,
+    "explicacao": "O ciclo de Calvin ocorre no estroma do cloroplasto, onde acontece a fixação do carbono."
+},
+{
+    "id": 49,
+    "tema": "Divisão celular",
+    "serie": "1",
+    "dificuldade": "media",
+    "pergunta": "Em qual etapa do ciclo celular ocorre a duplicação do DNA?",
+    "alternativas": ["G1", "G2", "Fase S", "Fase M"],
+    "correta": 2,
+    "explicacao": "A replicação do DNA ocorre durante a fase S da interfase."
+},
+{
+    "id": 50,
+    "tema": "Divisão celular",
+    "serie": "1",
+    "dificuldade": "media",
+    "pergunta": "Em qual fase da meiose ocorre o crossing-over?",
+    "alternativas": ["Metáfase I", "Anáfase I", "Prófase II", "Prófase I"],
+    "correta": 3,
+    "explicacao": "O crossing-over ocorre durante a prófase I, envolvendo a troca de segmentos entre cromátides não irmãs de cromossomos homólogos."
+},
+{
+    "id": 51,
+    "tema": "Embriologia",
+    "serie": "1",
+    "dificuldade": "media",
+    "pergunta": "Qual folheto embrionário origina o sistema nervoso?",
+    "alternativas": ["Ectoderma", "Mesoderma", "Endoderma", "Hipoblasto"],
+    "correta": 0,
+    "explicacao": "O ectoderma origina o sistema nervoso e a epiderme, entre outras estruturas."
+},
+{
+    "id": 52,
+    "tema": "Histologia",
+    "serie": "1",
+    "dificuldade": "facil",
+    "pergunta": "Qual tecido é especializado na transmissão de impulsos nervosos?",
+    "alternativas": ["Epitelial", "Nervoso", "Conjuntivo", "Muscular"],
+    "correta": 1,
+    "explicacao": "O tecido nervoso possui neurônios especializados na recepção e transmissão de sinais."
+},
+{
+    "id": 53,
+    "tema": "Histologia",
+    "serie": "1",
+    "dificuldade": "media",
+    "pergunta": "Qual célula do tecido ósseo é responsável pela reabsorção da matriz óssea?",
+    "alternativas": ["Osteoblasto", "Osteócito", "Osteoclasto", "Condroblasto"],
+    "correta": 2,
+    "explicacao": "Os osteoclastos promovem a reabsorção óssea e participam da remodelação dos ossos."
+},
+{
+    "id": 54,
+    "tema": "Histologia",
+    "serie": "1",
+    "dificuldade": "media",
+    "pergunta": "Qual tecido muscular apresenta discos intercalares?",
+    "alternativas": ["Liso", "Esquelético", "Visceral", "Cardíaco"],
+    "correta": 3,
+    "explicacao": "O tecido muscular cardíaco apresenta discos intercalares que auxiliam na comunicação e adesão entre suas células."
+}
+
+]

@@ -53,11 +53,19 @@ function criarCard(imgNome, titulo, descricao, link, idconteiner) {
 
   col.innerHTML = `
     <div class="card h-100" style="width: 18rem;">
-      <img src="img/thumb/${imgNome}" class="card-img-top">
+      <img src="img/thumb/${imgNome}"
+     class="card-img-top"
+     alt=""
+     loading="lazy">
       <div class="card-body d-flex flex-column">
         <h5 class="card-title">${titulo}</h5>
         <p class="card-text">${descricao}</p>
-        <a target="_blank" href="${link}" class="btn btn-primary mt-auto">Ir</a>
+        <a target="_blank"
+   rel="noopener noreferrer"
+   href="${link}"
+   class="btn btn-primary mt-auto">
+    Acessar material
+</a>
       </div>
     </div>
   `;

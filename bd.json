@@ -17,7 +17,7 @@
     "tags": "citologia",
     "tipo": "conteudo",
     "serie": "1",
-    "atual": true
+    "atual": false
   },
   {
     "titulo": "Sistema nervoso",
@@ -47,7 +47,7 @@
     "tags": "citologia",
     "tipo": "conteudo",
     "serie": "1",
-    "atual": true
+    "atual": false
   },
   {
     "titulo": "Aulão enem - Revisão de vertebrados",
@@ -57,7 +57,7 @@
     "tags": "zoologia",
     "tipo": "conteudo",
     "serie": "2|3",
-    "atual": true
+    "atual": false
   },
   {
     "titulo": "Fecundação e desenvolvimento embrionário",
@@ -67,7 +67,7 @@
     "tags": "embriologia",
     "tipo": "conteudo",
     "serie": "1",
-    "atual": true
+    "atual": false
   },
   {
     "titulo": "Sistema reprodutor feminino",
@@ -87,7 +87,7 @@
     "tags": "biotecnologia",
     "tipo": "conteudo",
     "serie": "3",
-    "atual": true
+    "atual": false
   },
   {
     "titulo": "Sistema circulatório",
@@ -97,7 +97,7 @@
     "tags": "fisiologia",
     "tipo": "conteudo",
     "serie": "2",
-    "atual": true
+    "atual": false
   },
   {
     "titulo": "Sistema respiratório",
@@ -827,7 +827,7 @@
     "tags": "zoologia",
     "tipo": "conteudo",
     "serie": "3",
-    "atual": true
+    "atual": false
   },
   {
     "titulo": "Metabolismo energético",
@@ -857,7 +857,7 @@
     "tags": "citologia",
     "tipo": "questoes",
     "serie": "1",
-    "atual": true
+    "atual": false
   },
   {
     "titulo": "Atividade",
@@ -867,7 +867,7 @@
     "tags": "citologia",
     "tipo": "questoes",
     "serie": "1",
-    "atual": true
+    "atual": false
   },
   {
     "titulo": "Atividade",
@@ -887,7 +887,7 @@
     "tags": "fisiologia",
     "tipo": "questoes",
     "serie": "2",
-    "atual": true
+    "atual": false
   },
   {
     "titulo": "Atividade",
